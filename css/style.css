@@ -1,0 +1,307 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('../image/Perpustakaan.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+a:hover {
+    color: #21618c;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: inherit; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+th, td {
+    padding: 12px 16px;
+    border: 1px solid #ddd;
+    text-align: left;
+    padding: 10px;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #3498db;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #050404;
+}
+
+a.button {
+    background-color: #2ecc71;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+a.button:hover {
+    background-color: #27ae60;
+}
+
+.action-link {
+    color: #e74c3c;
+}
+
+.action-link:hover {
+    color: #c0392b;
+}
+
+
+.header-buttons {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.box-login {
+     background-color: rgba(255, 255, 255, 0.7);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.box-login h1 {
+    margin-bottom: 25px;
+    color: #333333;
+}
+
+.box-login form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.box-login label {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+.box-login input[type="text"],
+.box-login input[type="password"] {
+    padding: 10px 12px;
+    border: 1px solid #000000;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+.box-login input[type="text"]:focus,
+.box-login input[type="password"]:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+.box-login button {
+    padding: 12px;
+    background-color: #3498db;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.box-login button:hover {
+    background-color: #2980b9;
+}
+
+.box-login p {
+    color: red;
+    margin-bottom: 20px;
+}
+
+
+.toggle-theme {
+  text-align: right;
+  margin-bottom: 10px;
+  
+}
+
+.toggle-theme button {
+  background-color: transparent;
+  border: none;
+  color: #3498db;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: color 0.3s;
+}
+
+.toggle-theme button:hover {
+  color: #2980b9;
+}
+
+
+body.light-mode tr:hover {
+    background-color: #f0f0f0;
+}
+
+body.dark-mode tr:hover {
+    background-color: #2a2a2a;
+}
+
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+}
+
+body.dark-mode table {
+ border-color: #555;
+  color: #ffffff;
+    border-collapse: collapse;
+}
+
+body.dark-mode th {
+background-color: #2d3e50;
+    color: #ffffff;
+}
+
+body.dark-mode th, body.dark-mode td {
+    border: 1px solid #555;
+}
+
+body.dark-mode a {
+  color: #4ea3ff;
+}
+
+body.dark-mode td {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+
+body.light-mode, body {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.dashboard-page table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dashboard-page th, .dashboard-page td {
+    padding: 8px 12px;
+    border: 1px solid #ffffff;
+}
+
+body.dark-mode .button, 
+body.dark-mode .action-link {
+    background-color: #333;
+    color: #f0f0f0;
+    border: 1px solid #666;
+}
+
+body.light-mode .button, 
+body.light-mode .action-link,
+.button, .action-link {
+    background-color: #f0f0f0;
+    color: #000;
+    border: 1px solid #ccc;
+}
+
+.button, .action-link {
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.form-box {
+    background: #fff;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 28px 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+.form-box label {
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+    font-size: 15px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="number"] {
+    width: 100%;
+    padding: 10px 8px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-box button:hover {
+    background: #125ea2;
+}
+
+img {
+    display: block;
+    margin: 0 auto; 
+}
+
+
